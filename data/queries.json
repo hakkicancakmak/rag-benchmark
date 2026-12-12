@@ -1,0 +1,927 @@
+[
+  {
+    "id": "q-exact-01",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR4091 hatası alındığında hangi tablo kilit altında kalır?",
+    "relevant_chunk_ids": [
+      "settlement-batcher#c1"
+    ]
+  },
+  {
+    "id": "q-exact-02",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR5042 kodu üretildiğinde trafik hangi yedek kanala devredilir?",
+    "relevant_chunk_ids": [
+      "payment-router#c1"
+    ]
+  },
+  {
+    "id": "q-exact-03",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What score threshold triggers ERR9014?",
+    "relevant_chunk_ids": [
+      "fraud-guard#c1"
+    ]
+  },
+  {
+    "id": "q-exact-04",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "CFG7204 kuralının izin verdiği en yüksek saklama süresi kaç saattir?",
+    "relevant_chunk_ids": [
+      "idempotency-guard#c2"
+    ]
+  },
+  {
+    "id": "q-exact-05",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What condition causes ERR5008 to abort the operation?",
+    "relevant_chunk_ids": [
+      "ledger-writer#c1"
+    ]
+  },
+  {
+    "id": "q-exact-06",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR4012 kaydı hangi doğrulama başarısız olduğunda düşülür?",
+    "relevant_chunk_ids": [
+      "qnb-pos-adapter#c1"
+    ]
+  },
+  {
+    "id": "q-exact-07",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What age threshold triggers ALRT6019?",
+    "relevant_chunk_ids": [
+      "outbox-dispatcher#c1"
+    ]
+  },
+  {
+    "id": "q-exact-08",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ALRT7712 alarmı hangi doluluk eşiğinde tetiklenir?",
+    "relevant_chunk_ids": [
+      "postgres-wal-tuning#c0"
+    ]
+  },
+  {
+    "id": "q-exact-09",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR5503 hatası hangi zaman aşımı ayarı yüzünden oluşur?",
+    "relevant_chunk_ids": [
+      "zero-downtime-migrations#c1"
+    ]
+  },
+  {
+    "id": "q-exact-10",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What kind of incoming request is rejected with POL4031?",
+    "relevant_chunk_ids": [
+      "mcp-gateway-security#c1"
+    ]
+  },
+  {
+    "id": "q-exact-11",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "SYS1094 bozulmasını önlemek için tanı logları nereye yazılmalı?",
+    "relevant_chunk_ids": [
+      "mcp-protocol-core#c1"
+    ]
+  },
+  {
+    "id": "q-exact-12",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What sensitive fields does AUD8815 replace before storage?",
+    "relevant_chunk_ids": [
+      "audit-sink#c1"
+    ]
+  },
+  {
+    "id": "q-exact-13",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR6104 kodu loglandığında köprü sokete ne yapar?",
+    "relevant_chunk_ids": [
+      "iso8583-bridge#c1"
+    ]
+  },
+  {
+    "id": "q-exact-14",
+    "category": "exact_term",
+    "language": "en",
+    "query": "When do calls abort with ERR6209?",
+    "relevant_chunk_ids": [
+      "hsm-key-pool#c1"
+    ]
+  },
+  {
+    "id": "q-exact-15",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR6318 kodu kaç takvim günü kanıt yüklenmezse oluşur?",
+    "relevant_chunk_ids": [
+      "chargeback-desk#c1"
+    ]
+  },
+  {
+    "id": "q-exact-16",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What drop percentage aborts the table swap with ERR6411?",
+    "relevant_chunk_ids": [
+      "bin-directory-sync#c1"
+    ]
+  },
+  {
+    "id": "q-exact-17",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ERR6527 hatası hangi uyuşmazlıkta transferi durdurur?",
+    "relevant_chunk_ids": [
+      "payout-scheduler#c1"
+    ]
+  },
+  {
+    "id": "q-exact-18",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What missing token triggers ERR6634 during detokenization?",
+    "relevant_chunk_ids": [
+      "token-vault-pci#c1"
+    ]
+  },
+  {
+    "id": "q-exact-19",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "POL7108 karar kodu üretildiğinde istemciye hangi başlık dönülür?",
+    "relevant_chunk_ids": [
+      "rate-limiter-redis#c1"
+    ]
+  },
+  {
+    "id": "q-exact-20",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What pull request violation fails CI builds with CFG7319?",
+    "relevant_chunk_ids": [
+      "schema-registry-avro#c1"
+    ]
+  },
+  {
+    "id": "q-exact-21",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "ALRT7422 uyarısı hangi milisaniye gecikme sınırında tetiklenir?",
+    "relevant_chunk_ids": [
+      "read-replica-router#c1"
+    ]
+  },
+  {
+    "id": "q-exact-22",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What lag threshold causes monitoring to fire ALRT7536?",
+    "relevant_chunk_ids": [
+      "cdc-debezium-bridge#c1"
+    ]
+  },
+  {
+    "id": "q-exact-23",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "POL8124 kodu hangi skor eşiğinin üzerinde kullanıcı onayı ister?",
+    "relevant_chunk_ids": [
+      "prompt-injection-guard#c1"
+    ]
+  },
+  {
+    "id": "q-exact-24",
+    "category": "exact_term",
+    "language": "en",
+    "query": "What outbound attempt causes immediate termination with POL8452?",
+    "relevant_chunk_ids": [
+      "agent-sandbox-runner#c1"
+    ]
+  },
+  {
+    "id": "q-exact-25",
+    "category": "exact_term",
+    "language": "tr",
+    "query": "SYS9107 hatası hangi güvenlik mekanizması doğrulanamadığında terfiyi durdurur?",
+    "relevant_chunk_ids": [
+      "dr-failover-drill#c1"
+    ]
+  },
+  {
+    "id": "q-sem-01",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Müşteri ödeme ekranında düğmeye iki kez bastığında karttan mükerrer çekim olmasını nasıl engelliyoruz?",
+    "relevant_chunk_ids": [
+      "idempotency-guard#c0"
+    ]
+  },
+  {
+    "id": "q-sem-02",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we avoid dropping customer traffic while renaming a column or adding indexes on a live production database?",
+    "relevant_chunk_ids": [
+      "zero-downtime-migrations#c0"
+    ]
+  },
+  {
+    "id": "q-sem-03",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Veritabanına yazıp aynı anda mesaj kuyruğuna gönderirken aradaki çökme yüzünden veri tutarsızlığı oluşmasını nasıl önleriz?",
+    "relevant_chunk_ids": [
+      "outbox-dispatcher#c0"
+    ]
+  },
+  {
+    "id": "q-sem-04",
+    "category": "semantic",
+    "language": "en",
+    "query": "How can coding agents keep remembering past engineering choices locally without paying for cloud vector databases?",
+    "relevant_chunk_ids": [
+      "second-brain-memory#c0"
+    ]
+  },
+  {
+    "id": "q-sem-05",
+    "category": "semantic",
+    "language": "tr",
+    "query": "İki aşamalı aramada ikinci skorlama katmanının gecikme maliyeti ile kalite kazancı arasındaki denge nedir?",
+    "relevant_chunk_ids": [
+      "rag-reranking-latency#c1"
+    ]
+  },
+  {
+    "id": "q-sem-06",
+    "category": "semantic",
+    "language": "en",
+    "query": "Why shouldn't distributed locks and rate counter caches live in the exact same in-memory store instance?",
+    "relevant_chunk_ids": [
+      "redis-lock-cluster#c0"
+    ]
+  },
+  {
+    "id": "q-sem-07",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Üye işyerlerine giden asenkron ödeme bildirimleri başarısız olduğunda ne kadar süre boyunca tekrar deneniyor?",
+    "relevant_chunk_ids": [
+      "webhook-relay#c1"
+    ]
+  },
+  {
+    "id": "q-sem-08",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we stop developers from accidentally committing cloud credentials or tokens into Git history?",
+    "relevant_chunk_ids": [
+      "secret-scanning-ci#c0"
+    ]
+  },
+  {
+    "id": "q-sem-09",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Yeni bir özelliği aşamalı açarken hata oranı yükselirse yeniden deploy yapmadan nasıl geri kapatıyoruz?",
+    "relevant_chunk_ids": [
+      "feature-flags-rollout#c1"
+    ]
+  },
+  {
+    "id": "q-sem-10",
+    "category": "semantic",
+    "language": "en",
+    "query": "What happens when an LLM prompt puts a changing timestamp at the very start of the system instructions?",
+    "relevant_chunk_ids": [
+      "llm-prompt-caching#c0"
+    ]
+  },
+  {
+    "id": "q-sem-11",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Sertifikaların hafta sonu süresi dolup kesinti çıkarmaması için yenileme süreci nasıl otomatikleştiriliyor?",
+    "relevant_chunk_ids": [
+      "tls-cert-rotation#c0"
+    ]
+  },
+  {
+    "id": "q-sem-12",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we verify that a RAG change actually improved retrieval before trusting LLM answer quality?",
+    "relevant_chunk_ids": [
+      "agent-eval-harness#c0"
+    ]
+  },
+  {
+    "id": "q-sem-13",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Açık metin kart anahtarlarını uygulama belleğine hiç çıkarmadan donanım üzerinde PIN ve MAC işlemleri nasıl yapılıyor?",
+    "relevant_chunk_ids": [
+      "hsm-key-pool#c0"
+    ]
+  },
+  {
+    "id": "q-sem-14",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we prevent external PDFs or GitHub issues from tricking an autonomous agent into calling unauthorized tools?",
+    "relevant_chunk_ids": [
+      "prompt-injection-guard#c0"
+    ]
+  },
+  {
+    "id": "q-sem-15",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Yavaş çalışan bir iş ortağı webhook sunucusunun tüm kart provizyon iş parçacıklarını kilitlemesini nasıl önlüyoruz?",
+    "relevant_chunk_ids": [
+      "bulkhead-proxy#c0"
+    ]
+  },
+  {
+    "id": "q-sem-16",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we protect database consistency if a multi-step checkout succeeds on payment capture but fails when reserving stock?",
+    "relevant_chunk_ids": [
+      "saga-coordinator#c0"
+    ]
+  },
+  {
+    "id": "q-sem-17",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Ajanın ürettiği Python kodlarını ana sunucunun ortam değişkenlerine erişemeyecek şekilde nerede ve nasıl çalıştırıyoruz?",
+    "relevant_chunk_ids": [
+      "agent-sandbox-runner#c0"
+    ]
+  },
+  {
+    "id": "q-sem-18",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we prevent mixing incompatible embedding vector versions inside the same search index during a model upgrade?",
+    "relevant_chunk_ids": [
+      "embedding-drift-watcher#c0"
+    ]
+  },
+  {
+    "id": "q-sem-19",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Birbirine çok benzeyen sık sorulan sorularda dil modelini tekrar çağırmadan önceki yanıtı nasıl yeniden kullanıyoruz?",
+    "relevant_chunk_ids": [
+      "semantic-cache-layer#c0"
+    ]
+  },
+  {
+    "id": "q-sem-20",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we automatically catch unsupported numbers or invented policies in an LLM answer before showing it to users?",
+    "relevant_chunk_ids": [
+      "citation-verifier#c0"
+    ]
+  },
+  {
+    "id": "q-sem-21",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Üretim veritabanında gece ağır SELECT dökümü almadan satır değişikliklerini analitik veri gölüne nasıl aktarıyoruz?",
+    "relevant_chunk_ids": [
+      "cdc-debezium-bridge#c0"
+    ]
+  },
+  {
+    "id": "q-sem-22",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we keep regional disaster recovery drills under 30 seconds of data loss without split-brain writes?",
+    "relevant_chunk_ids": [
+      "dr-failover-drill#c0"
+    ]
+  },
+  {
+    "id": "q-sem-23",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Bulut konsolundan elle yapılan acil güvenlik grubu değişikliklerini Git koduyla sapmadan nasıl yakalıyoruz?",
+    "relevant_chunk_ids": [
+      "terraform-drift-bot#c0"
+    ]
+  },
+  {
+    "id": "q-sem-24",
+    "category": "semantic",
+    "language": "en",
+    "query": "How do we cut log storage costs while keeping recent JSON traces fast on NVMe and older records compliant?",
+    "relevant_chunk_ids": [
+      "log-retention-tiering#c0"
+    ]
+  },
+  {
+    "id": "q-sem-25",
+    "category": "semantic",
+    "language": "tr",
+    "query": "Bölgesel bir uç sunucu erişilemez olduğunda BGP rotasını otomatik geri çekip trafik salınımını nasıl engelliyoruz?",
+    "relevant_chunk_ids": [
+      "dns-anycast-health#c0"
+    ]
+  },
+  {
+    "id": "q-ctx-01",
+    "category": "contextual",
+    "language": "tr",
+    "query": "PaymentRouter servisinin varsayılan okuma zaman aşımı ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "payment-router#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-02",
+    "category": "contextual",
+    "language": "en",
+    "query": "What are FraudGuard's default read timeout and pod memory ceiling?",
+    "relevant_chunk_ids": [
+      "fraud-guard#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-03",
+    "category": "contextual",
+    "language": "tr",
+    "query": "SettlementBatcher servisinin bağlantı havuzu tavanı ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "settlement-batcher#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-04",
+    "category": "contextual",
+    "language": "en",
+    "query": "What hourly rate limit and connection pool cap does LedgerWriter enforce?",
+    "relevant_chunk_ids": [
+      "ledger-writer#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-05",
+    "category": "contextual",
+    "language": "tr",
+    "query": "ThreeDSOrchestrator servisinin varsayılan okuma zaman aşımı ve saatlik oran limiti nedir?",
+    "relevant_chunk_ids": [
+      "three-ds-orchestrator#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-06",
+    "category": "contextual",
+    "language": "tr",
+    "query": "QnbPosAdapter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?",
+    "relevant_chunk_ids": [
+      "qnb-pos-adapter#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-07",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and pod memory ceiling does WebhookRelay enforce?",
+    "relevant_chunk_ids": [
+      "webhook-relay#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-08",
+    "category": "contextual",
+    "language": "tr",
+    "query": "RefundEngine servisinin varsayılan okuma zaman aşımı ve saatlik oran limiti nedir?",
+    "relevant_chunk_ids": [
+      "refund-engine#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-09",
+    "category": "contextual",
+    "language": "en",
+    "query": "What connection pool cap and hourly rate limit does OutboxDispatcher enforce?",
+    "relevant_chunk_ids": [
+      "outbox-dispatcher#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-10",
+    "category": "contextual",
+    "language": "tr",
+    "query": "RiskReviewWorker servisinin varsayılan okuma zaman aşımı ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "risk-review-worker#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-11",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and hourly rate limit does AuditSink enforce?",
+    "relevant_chunk_ids": [
+      "audit-sink#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-12",
+    "category": "contextual",
+    "language": "en",
+    "query": "What connection pool cap and pod memory ceiling does KubeHpa enforce?",
+    "relevant_chunk_ids": [
+      "k8s-hpa-scaling#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-13",
+    "category": "contextual",
+    "language": "tr",
+    "query": "Iso8583Bridge servisinin varsayılan okuma zaman aşımı ve bağlantı havuzu tavanı nedir?",
+    "relevant_chunk_ids": [
+      "iso8583-bridge#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-14",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and hourly rate limit does HsmKeyPool enforce?",
+    "relevant_chunk_ids": [
+      "hsm-key-pool#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-15",
+    "category": "contextual",
+    "language": "tr",
+    "query": "ChargebackDesk servisinin saatlik oran limiti ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "chargeback-desk#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-16",
+    "category": "contextual",
+    "language": "en",
+    "query": "What connection pool cap and pod memory ceiling does BinDirectorySync enforce?",
+    "relevant_chunk_ids": [
+      "bin-directory-sync#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-17",
+    "category": "contextual",
+    "language": "tr",
+    "query": "PayoutScheduler servisinin varsayılan okuma zaman aşımı ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "payout-scheduler#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-18",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and connection pool cap does TokenVaultPci enforce?",
+    "relevant_chunk_ids": [
+      "token-vault-pci#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-19",
+    "category": "contextual",
+    "language": "tr",
+    "query": "TokenBucketLimiter servisinin saatlik oran limiti ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "rate-limiter-redis#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-20",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and hourly rate limit does SchemaRegistry enforce?",
+    "relevant_chunk_ids": [
+      "schema-registry-avro#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-21",
+    "category": "contextual",
+    "language": "tr",
+    "query": "ReadReplicaRouter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?",
+    "relevant_chunk_ids": [
+      "read-replica-router#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-22",
+    "category": "contextual",
+    "language": "en",
+    "query": "What connection pool cap and pod memory ceiling does DebeziumCdcBridge enforce?",
+    "relevant_chunk_ids": [
+      "cdc-debezium-bridge#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-23",
+    "category": "contextual",
+    "language": "tr",
+    "query": "PromptShield servisinin varsayılan okuma zaman aşımı ve bağlantı havuzu tavanı nedir?",
+    "relevant_chunk_ids": [
+      "prompt-injection-guard#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-24",
+    "category": "contextual",
+    "language": "en",
+    "query": "What default read timeout and pod memory ceiling does HnswVectorStore enforce?",
+    "relevant_chunk_ids": [
+      "vector-index-hnsw#c2"
+    ]
+  },
+  {
+    "id": "q-ctx-25",
+    "category": "contextual",
+    "language": "tr",
+    "query": "CiliumNetPolicy servisinin saatlik oran limiti ve pod bellek sınırı nedir?",
+    "relevant_chunk_ids": [
+      "k8s-network-policy#c2"
+    ]
+  },
+  {
+    "id": "q-mh-01",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "FraudGuard 70-84 arası risk skoru ürettiğinde olay hangi kuyruğa yazılır ve o kuyruğu tüketen işçinin tekrar deneme politikası nedir?",
+    "relevant_chunk_ids": [
+      "fraud-guard#c1",
+      "risk-review-worker#c1"
+    ]
+  },
+  {
+    "id": "q-mh-02",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does PaymentRouter route primary card authorizations and how does the downstream QNB adapter validate callback hashes?",
+    "relevant_chunk_ids": [
+      "payment-router#c0",
+      "qnb-pos-adapter#c1"
+    ]
+  },
+  {
+    "id": "q-mh-03",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "LedgerWriter kayıtları kesinleştikten sonra olayları hangi bileşen üzerinden Kafka'ya çıkarır ve o bileşen ne sıklıkla yoklama yapar?",
+    "relevant_chunk_ids": [
+      "ledger-writer#c1",
+      "outbox-dispatcher#c1"
+    ]
+  },
+  {
+    "id": "q-mh-04",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "When OrderWorker rejects an invalid state transition to DeadLetterTopic, how does the hourly recovery job audit and replay those messages?",
+    "relevant_chunk_ids": [
+      "order-worker#c0",
+      "reconciliation-job#c0"
+    ]
+  },
+  {
+    "id": "q-mh-05",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "McpGateway onayladığı araç çağrıları için gizli anahtarı hangi bileşenden çeker ve o bileşende dinamik DB kiralama süresi kaç dakikadır?",
+    "relevant_chunk_ids": [
+      "mcp-gateway-security#c1",
+      "vault-injector#c1"
+    ]
+  },
+  {
+    "id": "q-mh-06",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "Where does McpGateway send structured allow/deny tool events and how are PII fields masked before archiving?",
+    "relevant_chunk_ids": [
+      "mcp-gateway-security#c1",
+      "audit-sink#c1"
+    ]
+  },
+  {
+    "id": "q-mh-07",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "EdgeGateway /mcp trafiğini hangi katmana aktarır ve bu katman oturum bilgisini yatay ölçekleme için nerede saklar?",
+    "relevant_chunk_ids": [
+      "api-gateway-edge#c0",
+      "mcp-gateway-security#c2"
+    ]
+  },
+  {
+    "id": "q-mh-08",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does IdempotencyGuard lock duplicate payment retries and why must its Redis cluster use noeviction?",
+    "relevant_chunk_ids": [
+      "idempotency-guard#c1",
+      "redis-lock-cluster#c0"
+    ]
+  },
+  {
+    "id": "q-mh-09",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "OutboxDispatcher üzerinden çıkan ödeme durumu olaylarını hangi servis üye işyerine iletir ve imza için hangi başlık kullanılır?",
+    "relevant_chunk_ids": [
+      "outbox-dispatcher#c0",
+      "webhook-relay#c0"
+    ]
+  },
+  {
+    "id": "q-mh-10",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does RefundEngine verify prior captured amounts before refunding, and what invariant protects double-entry balances?",
+    "relevant_chunk_ids": [
+      "refund-engine#c0",
+      "ledger-writer#c1"
+    ]
+  },
+  {
+    "id": "q-mh-11",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "CanaryGuard hata artışını hangi telemetri hattından izler ve o hat sağlıklı trafiğin yüzde kaçını örnekler?",
+    "relevant_chunk_ids": [
+      "feature-flags-rollout#c1",
+      "otel-tracing-pipeline#c0"
+    ]
+  },
+  {
+    "id": "q-mh-12",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does CertManager rotate EdgeGateway mTLS certificates and what body limit does EdgeGateway apply to REST endpoints?",
+    "relevant_chunk_ids": [
+      "tls-cert-rotation#c0",
+      "api-gateway-edge#c2"
+    ]
+  },
+  {
+    "id": "q-mh-13",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "PaymentRouter birincil adaptörden yanıt alamayınca hangi yedek köprüye geçer ve o köprü MAC üretimi için hangi donanım havuzunu kullanır?",
+    "relevant_chunk_ids": [
+      "payment-router#c1",
+      "iso8583-bridge#c0"
+    ]
+  },
+  {
+    "id": "q-mh-14",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does Iso8583Bridge compute MAC tags and how fast does HsmKeyPool fail over when an HSM partition drops its session?",
+    "relevant_chunk_ids": [
+      "iso8583-bridge#c0",
+      "hsm-key-pool#c1"
+    ]
+  },
+  {
+    "id": "q-mh-15",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "SettlementBatcher gece mutabakatını nereden okuyup üretir ve kesinleşen üye işyeri hakedişleri hangi servisle IBAN'a aktarılır?",
+    "relevant_chunk_ids": [
+      "settlement-batcher#c0",
+      "payout-scheduler#c0"
+    ]
+  },
+  {
+    "id": "q-mh-16",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "Which service publishes nightly 8-digit BIN snapshots to PaymentRouter, and how does PaymentRouter route cards below risk score 70?",
+    "relevant_chunk_ids": [
+      "bin-directory-sync#c0",
+      "payment-router#c0"
+    ]
+  },
+  {
+    "id": "q-mh-17",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "EdgeGateway istemci kotalarını hangi hız sınırlayıcı servise sorar ve o servis sabit pencere patlamasını önlemek için hangi algoritmayı kullanır?",
+    "relevant_chunk_ids": [
+      "rate-limiter-redis#c0",
+      "api-gateway-edge#c1"
+    ]
+  },
+  {
+    "id": "q-mh-18",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does SagaCoordinator recover when stock reservation fails after capture, and how does RefundEngine handle same-day unsettled payments?",
+    "relevant_chunk_ids": [
+      "saga-coordinator#c0",
+      "refund-engine#c1"
+    ]
+  },
+  {
+    "id": "q-mh-19",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "McpGateway kod çalıştırma isteklerini hangi izole mikroVM ortamına gönderir ve o ortam yetkisiz dış ağ erişiminde hangi hata kodunu döner?",
+    "relevant_chunk_ids": [
+      "mcp-gateway-security#c0",
+      "agent-sandbox-runner#c1"
+    ]
+  },
+  {
+    "id": "q-mh-20",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does EmbeddingDriftWatcher validate a blue-green vector index upgrade, and what regression threshold breaks CI in EvalHarness?",
+    "relevant_chunk_ids": [
+      "embedding-drift-watcher#c1",
+      "agent-eval-harness#c1"
+    ]
+  },
+  {
+    "id": "q-mh-21",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "LlmAdapter tekrarlanan sorularda maliyeti düşürmek için hangi önbellek katmanını kontrol eder ve o katman hangi kosinüs eşiğinde yanıtı tekrar kullanır?",
+    "relevant_chunk_ids": [
+      "semantic-cache-layer#c0",
+      "llm-prompt-caching#c1"
+    ]
+  },
+  {
+    "id": "q-mh-22",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does CitationVerifier check generated policy claims, and how does HybridRetriever assemble candidates before reranking?",
+    "relevant_chunk_ids": [
+      "citation-verifier#c0",
+      "rag-reranking-latency#c0"
+    ]
+  },
+  {
+    "id": "q-mh-23",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "CiliumNetPolicy hangi PCI servisini varsayılan deny-all ile izole eder ve yetkisiz detokenize isteği o serviste hangi hata kodunu döner?",
+    "relevant_chunk_ids": [
+      "k8s-network-policy#c1",
+      "token-vault-pci#c1"
+    ]
+  },
+  {
+    "id": "q-mh-24",
+    "category": "multi_hop",
+    "language": "en",
+    "query": "How does LogTieringWorker compact AuditSink logs into SiemArchive, and what retention window applies to hot NVMe indices?",
+    "relevant_chunk_ids": [
+      "log-retention-tiering#c0",
+      "audit-sink#c0"
+    ]
+  },
+  {
+    "id": "q-mh-25",
+    "category": "multi_hop",
+    "language": "tr",
+    "query": "ChaosFaultInjector hangi servis ağına sentetik gecikme enjekte eder ve o ağda kalan bütçe sıfırlanınca hangi hata kodu döner?",
+    "relevant_chunk_ids": [
+      "chaos-fault-injector#c0",
+      "grpc-deadline-propagation#c1"
+    ]
+  }
+]
