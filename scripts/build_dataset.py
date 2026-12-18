@@ -28,14 +28,14 @@ CORE_DOCUMENTS = [
         "title": "PaymentRouter Servis Mimarisi ve Banka Yönlendirme",
         "domain": "fintech",
         "language": "tr",
-        "entities": ["PaymentRouter", "FraudGuard", "QnbPosAdapter", "Iso8583Bridge", "ERR5042"],
+        "entities": ["PaymentRouter", "FraudGuard", "AlphaPosAdapter", "Iso8583Bridge", "ERR5042"],
         "relations": [
             ["PaymentRouter", "calls", "FraudGuard"],
-            ["PaymentRouter", "routes_to", "QnbPosAdapter"],
+            ["PaymentRouter", "routes_to", "AlphaPosAdapter"],
             ["PaymentRouter", "falls_back_to", "Iso8583Bridge"],
         ],
         "content": """## Genel Bakış
-PaymentRouter, sanal POS ödeme isteklerini BIN tablosuna göre doğru banka adaptörüne yönlendiren çekirdek ödeme servisidir. Her işlem önce FraudGuard servisinden risk skoru alır; skor 70 altındaysa işlem birincil banka kanalı olan QnbPosAdapter üzerine iletilir.
+PaymentRouter, sanal POS ödeme isteklerini BIN tablosuna göre doğru banka adaptörüne yönlendiren çekirdek ödeme servisidir. Her işlem önce FraudGuard servisinden risk skoru alır; skor 70 altındaysa işlem birincil banka kanalı olan AlphaPosAdapter üzerine iletilir.
 
 ## Hata Kodları ve Yedekleme
 Birincil banka adaptöründen yanıt alınamazsa sistem `ERR5042` kodunu üretir ve 200 ms beklemeden sonra trafiği yedek kanal olan Iso8583Bridge üzerine devreder. Gün içi kesintilerde devre kesici beş ardışık zaman aşımında açılır.
@@ -158,16 +158,16 @@ Kart sahibi challenge ekranını 5 dakika içinde tamamlamazsa oturum düşer ve
 Bu servis için varsayılan okuma zaman aşımı 20 saniye, bağlantı havuzu tavanı 40, saatlik oran limiti 12.000 istek ve pod bellek sınırı 640 MB olarak sabitlenmiştir.""",
     },
     {
-        "id": "qnb-pos-adapter",
-        "title": "QnbPosAdapter Sanal POS Entegrasyon Katmanı",
+        "id": "alpha-pos-adapter",
+        "title": "AlphaPosAdapter Sanal POS Entegrasyon Katmanı",
         "domain": "fintech",
         "language": "mixed",
-        "entities": ["QnbPosAdapter", "HashValidator", "PaymentRouter", "ERR4012"],
+        "entities": ["AlphaPosAdapter", "HashValidator", "PaymentRouter", "ERR4012"],
         "relations": [
-            ["QnbPosAdapter", "uses", "HashValidator"],
+            ["AlphaPosAdapter", "uses", "HashValidator"],
         ],
         "content": """## Entegrasyon Özeti
-QnbPosAdapter, iç ödeme modelini QNBpay REST sözleşmesine dönüştürür. Taksit sorgulama (`get_installments`), 2D/3D provizyon ve iade uç noktaları tek bir adaptör arkasında toplanır.
+AlphaPosAdapter, iç ödeme modelini AlphaPOS REST sözleşmesine dönüştürür. Taksit sorgulama (`get_installments`), 2D/3D provizyon ve iade uç noktaları tek bir adaptör arkasında toplanır.
 
 ## İmza Doğrulama
 Giden her istekte `HashValidator` bileşeni `merchant_key` ve `app_secret` kullanarak SHA-512 tabanlı `hash_key` üretir. Callback yanıtındaki imza tutmazsa işlem iptal edilir ve `ERR4012` kaydı düşülür.
@@ -199,16 +199,16 @@ This service enforces a default read timeout of 5 seconds, connection pool cap o
         "title": "RefundEngine Kısmi ve Tam İade Süreci",
         "domain": "fintech",
         "language": "tr",
-        "entities": ["RefundEngine", "LedgerWriter", "QnbPosAdapter", "REFUND_EXCEEDS_CAPTURE_422"],
+        "entities": ["RefundEngine", "LedgerWriter", "AlphaPosAdapter", "REFUND_EXCEEDS_CAPTURE_422"],
         "relations": [
             ["RefundEngine", "checks", "LedgerWriter"],
-            ["RefundEngine", "calls", "QnbPosAdapter"],
+            ["RefundEngine", "calls", "AlphaPosAdapter"],
         ],
         "content": """## İş Kuralları
 RefundEngine, üye işyerlerinden gelen tam ve kısmi iade taleplerini işler. İade tutarı onaylanmadan önce LedgerWriter üzerinden orijinal tahsilat ve daha önce yapılmış kısmi iadelerin toplamı doğrulanır.
 
 ## Tutar Kontrolleri
-Toplam iade miktarı orijinal tahsilatı aşarsa istek `REFUND_EXCEEDS_CAPTURE_422` hatasıyla reddedilir. Aynı gün içinde henüz takasa girmemiş işlemler için iade yerine iptal (void) akışı QnbPosAdapter üzerinden çağrılır.
+Toplam iade miktarı orijinal tahsilatı aşarsa istek `REFUND_EXCEEDS_CAPTURE_422` hatasıyla reddedilir. Aynı gün içinde henüz takasa girmemiş işlemler için iade yerine iptal (void) akışı AlphaPosAdapter üzerinden çağrılır.
 
 ## Operasyonel Limitler ve SLA
 Bu servis için varsayılan okuma zaman aşımı 15 saniye, bağlantı havuzu tavanı 16, saatlik oran limiti 3.600 istek ve pod bellek sınırı 384 MB olarak sabitlenmiştir.""",
@@ -613,13 +613,13 @@ Bu servis için varsayılan okuma zaman aşımı 14 saniye, bağlantı havuzu ta
         "title": "BulkheadProxy Downstream Fault Isolation Pools",
         "domain": "backend",
         "language": "en",
-        "entities": ["BulkheadProxy", "QnbPosAdapter", "WebhookRelay", "SYS7751"],
+        "entities": ["BulkheadProxy", "AlphaPosAdapter", "WebhookRelay", "SYS7751"],
         "relations": [
-            ["BulkheadProxy", "isolates", "QnbPosAdapter"],
+            ["BulkheadProxy", "isolates", "AlphaPosAdapter"],
             ["BulkheadProxy", "isolates", "WebhookRelay"],
         ],
         "content": """## Pool Partitioning
-BulkheadProxy assigns isolated worker thread pools and bounded semaphore queues per external partner so a slow merchant webhook server never starves card authorization threads bound for QnbPosAdapter.
+BulkheadProxy assigns isolated worker thread pools and bounded semaphore queues per external partner so a slow merchant webhook server never starves card authorization threads bound for AlphaPosAdapter.
 
 ## Fast-Fail Shedding
 When a partner's isolated queue reaches 100% saturation for more than 2 seconds, incoming requests shed immediately with `SYS7751` instead of piling up memory in upstream callers.
@@ -1498,7 +1498,7 @@ QUERIES = [
     {"id": "q-exact-03", "category": "exact_term", "language": "en", "query": "What score threshold triggers ERR9014?", "relevant_chunk_ids": ["fraud-guard#c1"]},
     {"id": "q-exact-04", "category": "exact_term", "language": "tr", "query": "CFG7204 kuralının izin verdiği en yüksek saklama süresi kaç saattir?", "relevant_chunk_ids": ["idempotency-guard#c2"]},
     {"id": "q-exact-05", "category": "exact_term", "language": "en", "query": "What condition causes ERR5008 to abort the operation?", "relevant_chunk_ids": ["ledger-writer#c1"]},
-    {"id": "q-exact-06", "category": "exact_term", "language": "tr", "query": "ERR4012 kaydı hangi doğrulama başarısız olduğunda düşülür?", "relevant_chunk_ids": ["qnb-pos-adapter#c1"]},
+    {"id": "q-exact-06", "category": "exact_term", "language": "tr", "query": "ERR4012 kaydı hangi doğrulama başarısız olduğunda düşülür?", "relevant_chunk_ids": ["alpha-pos-adapter#c1"]},
     {"id": "q-exact-07", "category": "exact_term", "language": "en", "query": "What age threshold triggers ALRT6019?", "relevant_chunk_ids": ["outbox-dispatcher#c1"]},
     {"id": "q-exact-08", "category": "exact_term", "language": "tr", "query": "ALRT7712 alarmı hangi doluluk eşiğinde tetiklenir?", "relevant_chunk_ids": ["postgres-wal-tuning#c0"]},
     {"id": "q-exact-09", "category": "exact_term", "language": "tr", "query": "ERR5503 hatası hangi zaman aşımı ayarı yüzünden oluşur?", "relevant_chunk_ids": ["zero-downtime-migrations#c1"]},
@@ -1556,7 +1556,7 @@ QUERIES = [
     {"id": "q-ctx-03", "category": "contextual", "language": "tr", "query": "SettlementBatcher servisinin bağlantı havuzu tavanı ve pod bellek sınırı nedir?", "relevant_chunk_ids": ["settlement-batcher#c2"]},
     {"id": "q-ctx-04", "category": "contextual", "language": "en", "query": "What hourly rate limit and connection pool cap does LedgerWriter enforce?", "relevant_chunk_ids": ["ledger-writer#c2"]},
     {"id": "q-ctx-05", "category": "contextual", "language": "tr", "query": "ThreeDSOrchestrator servisinin varsayılan okuma zaman aşımı ve saatlik oran limiti nedir?", "relevant_chunk_ids": ["three-ds-orchestrator#c2"]},
-    {"id": "q-ctx-06", "category": "contextual", "language": "tr", "query": "QnbPosAdapter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?", "relevant_chunk_ids": ["qnb-pos-adapter#c2"]},
+    {"id": "q-ctx-06", "category": "contextual", "language": "tr", "query": "AlphaPosAdapter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?", "relevant_chunk_ids": ["alpha-pos-adapter#c2"]},
     {"id": "q-ctx-07", "category": "contextual", "language": "en", "query": "What default read timeout and pod memory ceiling does WebhookRelay enforce?", "relevant_chunk_ids": ["webhook-relay#c2"]},
     {"id": "q-ctx-08", "category": "contextual", "language": "tr", "query": "RefundEngine servisinin varsayılan okuma zaman aşımı ve saatlik oran limiti nedir?", "relevant_chunk_ids": ["refund-engine#c2"]},
     {"id": "q-ctx-09", "category": "contextual", "language": "en", "query": "What connection pool cap and hourly rate limit does OutboxDispatcher enforce?", "relevant_chunk_ids": ["outbox-dispatcher#c2"]},
@@ -1581,7 +1581,7 @@ QUERIES = [
     # 4. MULTI_HOP (25 queries: 2 exact chunks across 2 connected documents)
     # =========================================================================
     {"id": "q-mh-01", "category": "multi_hop", "language": "tr", "query": "FraudGuard 70-84 arası risk skoru ürettiğinde olay hangi kuyruğa yazılır ve o kuyruğu tüketen işçinin tekrar deneme politikası nedir?", "relevant_chunk_ids": ["fraud-guard#c1", "risk-review-worker#c1"]},
-    {"id": "q-mh-02", "category": "multi_hop", "language": "en", "query": "How does PaymentRouter route primary card authorizations and how does the downstream QNB adapter validate callback hashes?", "relevant_chunk_ids": ["payment-router#c0", "qnb-pos-adapter#c1"]},
+    {"id": "q-mh-02", "category": "multi_hop", "language": "en", "query": "How does PaymentRouter route primary card authorizations and how does the downstream AlphaPOS adapter validate callback hashes?", "relevant_chunk_ids": ["payment-router#c0", "alpha-pos-adapter#c1"]},
     {"id": "q-mh-03", "category": "multi_hop", "language": "tr", "query": "LedgerWriter kayıtları kesinleştikten sonra olayları hangi bileşen üzerinden Kafka'ya çıkarır ve o bileşen ne sıklıkla yoklama yapar?", "relevant_chunk_ids": ["ledger-writer#c1", "outbox-dispatcher#c1"]},
     {"id": "q-mh-04", "category": "multi_hop", "language": "en", "query": "When OrderWorker rejects an invalid state transition to DeadLetterTopic, how does the hourly recovery job audit and replay those messages?", "relevant_chunk_ids": ["order-worker#c0", "reconciliation-job#c0"]},
     {"id": "q-mh-05", "category": "multi_hop", "language": "tr", "query": "McpGateway onayladığı araç çağrıları için gizli anahtarı hangi bileşenden çeker ve o bileşende dinamik DB kiralama süresi kaç dakikadır?", "relevant_chunk_ids": ["mcp-gateway-security#c1", "vault-injector#c1"]},

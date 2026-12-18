@@ -50,7 +50,7 @@
     "language": "tr",
     "query": "ERR4012 kaydı hangi doğrulama başarısız olduğunda düşülür?",
     "relevant_chunk_ids": [
-      "qnb-pos-adapter#c1"
+      "alpha-pos-adapter#c1"
     ]
   },
   {
@@ -498,9 +498,9 @@
     "id": "q-ctx-06",
     "category": "contextual",
     "language": "tr",
-    "query": "QnbPosAdapter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?",
+    "query": "AlphaPosAdapter servisinin bağlantı havuzu tavanı ve saatlik oran limiti nedir?",
     "relevant_chunk_ids": [
-      "qnb-pos-adapter#c2"
+      "alpha-pos-adapter#c2"
     ]
   },
   {
@@ -688,10 +688,10 @@
     "id": "q-mh-02",
     "category": "multi_hop",
     "language": "en",
-    "query": "How does PaymentRouter route primary card authorizations and how does the downstream QNB adapter validate callback hashes?",
+    "query": "How does PaymentRouter route primary card authorizations and how does the downstream AlphaPOS adapter validate callback hashes?",
     "relevant_chunk_ids": [
       "payment-router#c0",
-      "qnb-pos-adapter#c1"
+      "alpha-pos-adapter#c1"
     ]
   },
   {

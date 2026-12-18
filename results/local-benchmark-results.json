@@ -323,7 +323,7 @@
           "inc-catalog-001#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 74.67,
         "recall_at_5": 0.0,
@@ -1445,7 +1445,7 @@
         "retrieved_chunk_ids": [
           "aux-svc-tr-038#c2",
           "aux-svc-tr-019#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-003#c2",
           "aux-svc-tr-016#c2"
         ],
@@ -1466,14 +1466,14 @@
         "query_id": "q-ctx-06",
         "category": "contextual",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "aux-svc-tr-036#c2",
           "aux-svc-tr-025#c2",
           "aux-svc-tr-020#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 66.25,
         "recall_at_5": 1.0,
@@ -1951,14 +1951,14 @@
         "category": "multi_hop",
         "retrieved_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "bulkhead-proxy#c0",
           "webhook-relay#c0",
           "token-vault-pci#c1"
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 44.07,
         "recall_at_5": 0.5,
@@ -2218,7 +2218,7 @@
           "iso8583-bridge#c1",
           "payment-router#c1",
           "iso8583-bridge#c0",
-          "qnb-pos-adapter#c0"
+          "alpha-pos-adapter#c0"
         ],
         "relevant_chunk_ids": [
           "payment-router#c1",
@@ -2408,7 +2408,7 @@
         "retrieved_chunk_ids": [
           "llm-prompt-caching#c1",
           "citation-verifier#c0",
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "aux-svc-tr-037#c0",
           "feature-flags-rollout#c0"
         ],
@@ -2650,7 +2650,7 @@
           "inc-catalog-025#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 52.01,
         "recall_at_5": 0.0,
@@ -3725,7 +3725,7 @@
         "category": "contextual",
         "retrieved_chunk_ids": [
           "payout-scheduler#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "log-retention-tiering#c2",
           "aux-svc-tr-003#c2",
           "aux-svc-tr-004#c2"
@@ -3772,7 +3772,7 @@
         "retrieved_chunk_ids": [
           "aux-svc-tr-003#c2",
           "aux-svc-tr-019#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-006#c2",
           "aux-svc-tr-005#c2"
         ],
@@ -3797,10 +3797,10 @@
           "risk-review-worker#c2",
           "dr-failover-drill#c2",
           "aux-svc-tr-003#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 59.65,
         "recall_at_5": 1.0,
@@ -3843,7 +3843,7 @@
           "settlement-batcher#c2",
           "aux-svc-tr-003#c2",
           "aux-svc-tr-006#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
           "refund-engine#c2"
@@ -3958,7 +3958,7 @@
           "aux-svc-tr-005#c2",
           "aux-svc-tr-021#c2",
           "aux-svc-tr-006#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
           "iso8583-bridge#c2"
@@ -4285,7 +4285,7 @@
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 51.31,
         "recall_at_5": 0.5,
@@ -4736,7 +4736,7 @@
           "citation-verifier#c0",
           "llm-prompt-caching#c1",
           "agent-eval-harness#c0",
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "aux-svc-tr-037#c0"
         ],
         "relevant_chunk_ids": [
@@ -4977,7 +4977,7 @@
           "inc-catalog-002#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 81.72,
         "recall_at_5": 0.0,
@@ -6123,11 +6123,11 @@
           "read-replica-router#c2",
           "rate-limiter-redis#c2",
           "aux-svc-tr-020#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "dr-failover-drill#c2"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 84.44,
         "recall_at_5": 1.0,
@@ -6605,14 +6605,14 @@
         "category": "multi_hop",
         "retrieved_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "grpc-deadline-propagation#c0",
           "three-ds-orchestrator#c0",
-          "qnb-pos-adapter#c0"
+          "alpha-pos-adapter#c0"
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 87.82,
         "recall_at_5": 1.0,
@@ -7297,14 +7297,14 @@
         "query_id": "q-exact-06",
         "category": "exact_term",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "saga-coordinator#c1",
           "inc-catalog-018#c1",
           "inc-catalog-017#c1",
           "inc-catalog-016#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 15.44,
         "recall_at_5": 1.0,
@@ -8333,7 +8333,7 @@
         "category": "contextual",
         "retrieved_chunk_ids": [
           "read-replica-router#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "k8s-network-policy#c2",
           "aux-svc-tr-044#c2",
           "aux-svc-tr-029#c2"
@@ -8447,14 +8447,14 @@
         "query_id": "q-ctx-06",
         "category": "contextual",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "payment-router#c2",
           "aux-svc-tr-026#c2",
           "aux-svc-tr-004#c2",
           "aux-svc-tr-037#c2"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 19.35,
         "recall_at_5": 0.0,
@@ -8542,7 +8542,7 @@
           "read-replica-router#c2",
           "k8s-network-policy#c2",
           "log-retention-tiering#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-031#c2"
         ],
         "relevant_chunk_ids": [
@@ -8612,7 +8612,7 @@
           "aux-svc-tr-037#c2",
           "aux-svc-tr-004#c2",
           "aux-svc-tr-048#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
           "iso8583-bridge#c2"
@@ -8701,7 +8701,7 @@
         "category": "contextual",
         "retrieved_chunk_ids": [
           "read-replica-router#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-036#c2",
           "k8s-network-policy#c2",
           "aux-svc-tr-044#c2"
@@ -8839,7 +8839,7 @@
         "category": "contextual",
         "retrieved_chunk_ids": [
           "aux-svc-tr-004#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-015#c2",
           "k8s-network-policy#c2",
           "read-replica-router#c2"
@@ -8932,14 +8932,14 @@
         "category": "multi_hop",
         "retrieved_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "token-vault-pci#c1",
           "three-ds-orchestrator#c0",
           "bin-directory-sync#c0"
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 17.12,
         "recall_at_5": 0.5,
@@ -9245,7 +9245,7 @@
         "retrieved_chunk_ids": [
           "settlement-batcher#c0",
           "payout-scheduler#c0",
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "bin-directory-sync#c0",
           "settlement-batcher#c1"
         ],
@@ -9624,14 +9624,14 @@
         "query_id": "q-exact-06",
         "category": "exact_term",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "inc-catalog-002#c1",
           "inc-catalog-001#c1",
           "inc-catalog-025#c1",
           "inc-catalog-026#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 18.28,
         "recall_at_5": 1.0,
@@ -10659,7 +10659,7 @@
         "query_id": "q-ctx-01",
         "category": "contextual",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "dr-failover-drill#c2",
           "read-replica-router#c2",
           "risk-review-worker#c2",
@@ -10755,7 +10755,7 @@
           "read-replica-router#c2",
           "aux-svc-tr-001#c2",
           "rate-limiter-redis#c2",
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "relevant_chunk_ids": [
           "three-ds-orchestrator#c2"
@@ -10778,10 +10778,10 @@
           "aux-svc-tr-004#c2",
           "aux-svc-tr-020#c2",
           "read-replica-router#c2",
-          "qnb-pos-adapter#c0"
+          "alpha-pos-adapter#c0"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 20.96,
         "recall_at_5": 0.0,
@@ -10868,7 +10868,7 @@
         "retrieved_chunk_ids": [
           "read-replica-router#c2",
           "settlement-batcher#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "risk-review-worker#c2",
           "k8s-network-policy#c2"
         ],
@@ -10938,7 +10938,7 @@
           "aux-svc-tr-004#c2",
           "k8s-network-policy#c2",
           "aux-svc-tr-005#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "aux-svc-tr-020#c2"
         ],
         "relevant_chunk_ids": [
@@ -11029,7 +11029,7 @@
         "retrieved_chunk_ids": [
           "dr-failover-drill#c2",
           "risk-review-worker#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "read-replica-router#c2",
           "aux-svc-tr-005#c2"
         ],
@@ -11166,7 +11166,7 @@
         "category": "contextual",
         "retrieved_chunk_ids": [
           "aux-svc-tr-004#c2",
-          "qnb-pos-adapter#c2",
+          "alpha-pos-adapter#c2",
           "risk-review-worker#c2",
           "read-replica-router#c2",
           "k8s-network-policy#c2"
@@ -11266,7 +11266,7 @@
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 14.09,
         "recall_at_5": 0.5,
@@ -11572,7 +11572,7 @@
         "retrieved_chunk_ids": [
           "settlement-batcher#c0",
           "payout-scheduler#c0",
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "aux-svc-tr-012#c0",
           "payout-scheduler#c1"
         ],
@@ -11951,14 +11951,14 @@
         "query_id": "q-exact-06",
         "category": "exact_term",
         "retrieved_chunk_ids": [
-          "qnb-pos-adapter#c1",
+          "alpha-pos-adapter#c1",
           "inc-catalog-016#c1",
           "inc-catalog-017#c1",
           "inc-catalog-001#c1",
           "inc-catalog-018#c1"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 51.64,
         "recall_at_5": 1.0,
@@ -13108,7 +13108,7 @@
           "chargeback-desk#c2"
         ],
         "relevant_chunk_ids": [
-          "qnb-pos-adapter#c2"
+          "alpha-pos-adapter#c2"
         ],
         "latency_ms": 47.22,
         "recall_at_5": 0.0,
@@ -13588,12 +13588,12 @@
           "payment-router#c0",
           "grpc-deadline-propagation#c0",
           "three-ds-orchestrator#c0",
-          "qnb-pos-adapter#c0",
+          "alpha-pos-adapter#c0",
           "bulkhead-proxy#c0"
         ],
         "relevant_chunk_ids": [
           "payment-router#c0",
-          "qnb-pos-adapter#c1"
+          "alpha-pos-adapter#c1"
         ],
         "latency_ms": 57.18,
         "recall_at_5": 0.5,

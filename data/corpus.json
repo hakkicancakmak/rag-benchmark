@@ -7,7 +7,7 @@
     "entities": [
       "PaymentRouter",
       "FraudGuard",
-      "QnbPosAdapter",
+      "AlphaPosAdapter",
       "Iso8583Bridge",
       "ERR5042"
     ],
@@ -20,7 +20,7 @@
       [
         "PaymentRouter",
         "routes_to",
-        "QnbPosAdapter"
+        "AlphaPosAdapter"
       ],
       [
         "PaymentRouter",
@@ -28,7 +28,7 @@
         "Iso8583Bridge"
       ]
     ],
-    "content": "## Genel Bakış\nPaymentRouter, sanal POS ödeme isteklerini BIN tablosuna göre doğru banka adaptörüne yönlendiren çekirdek ödeme servisidir. Her işlem önce FraudGuard servisinden risk skoru alır; skor 70 altındaysa işlem birincil banka kanalı olan QnbPosAdapter üzerine iletilir.\n\n## Hata Kodları ve Yedekleme\nBirincil banka adaptöründen yanıt alınamazsa sistem `ERR5042` kodunu üretir ve 200 ms beklemeden sonra trafiği yedek kanal olan Iso8583Bridge üzerine devreder. Gün içi kesintilerde devre kesici beş ardışık zaman aşımında açılır.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 12 saniye, bağlantı havuzu tavanı 64, saatlik oran limiti 40.000 istek ve pod bellek sınırı 512 MB olarak sabitlenmiştir."
+    "content": "## Genel Bakış\nPaymentRouter, sanal POS ödeme isteklerini BIN tablosuna göre doğru banka adaptörüne yönlendiren çekirdek ödeme servisidir. Her işlem önce FraudGuard servisinden risk skoru alır; skor 70 altındaysa işlem birincil banka kanalı olan AlphaPosAdapter üzerine iletilir.\n\n## Hata Kodları ve Yedekleme\nBirincil banka adaptöründen yanıt alınamazsa sistem `ERR5042` kodunu üretir ve 200 ms beklemeden sonra trafiği yedek kanal olan Iso8583Bridge üzerine devreder. Gün içi kesintilerde devre kesici beş ardışık zaman aşımında açılır.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 12 saniye, bağlantı havuzu tavanı 64, saatlik oran limiti 40.000 istek ve pod bellek sınırı 512 MB olarak sabitlenmiştir."
   },
   {
     "id": "fraud-guard",
@@ -181,24 +181,24 @@
     "content": "## Protokol Akışı\nThreeDSOrchestrator, EMV 3DS 2.2 sürtünmesiz (frictionless) ve SMS/uygulama onaylı (challenge) doğrulama adımlarını yönetir. Kart doğrulama isteği önce AcsDirectory sunucusuna iletilir, doğrulama tamamlanınca kriptogram PaymentRouter servisine geri döner.\n\n## Zaman Aşımı Davranışı\nKart sahibi challenge ekranını 5 dakika içinde tamamlamazsa oturum düşer ve `TDS_CHALLENGE_TIMEOUT_408` kodu üretilir. İstemci tarafında eski bir `threeDSServerTransID` ile tekrar doğrulama yapılamaz.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 20 saniye, bağlantı havuzu tavanı 40, saatlik oran limiti 12.000 istek ve pod bellek sınırı 640 MB olarak sabitlenmiştir."
   },
   {
-    "id": "qnb-pos-adapter",
-    "title": "QnbPosAdapter Sanal POS Entegrasyon Katmanı",
+    "id": "alpha-pos-adapter",
+    "title": "AlphaPosAdapter Sanal POS Entegrasyon Katmanı",
     "domain": "fintech",
     "language": "mixed",
     "entities": [
-      "QnbPosAdapter",
+      "AlphaPosAdapter",
       "HashValidator",
       "PaymentRouter",
       "ERR4012"
     ],
     "relations": [
       [
-        "QnbPosAdapter",
+        "AlphaPosAdapter",
         "uses",
         "HashValidator"
       ]
     ],
-    "content": "## Entegrasyon Özeti\nQnbPosAdapter, iç ödeme modelini QNBpay REST sözleşmesine dönüştürür. Taksit sorgulama (`get_installments`), 2D/3D provizyon ve iade uç noktaları tek bir adaptör arkasında toplanır.\n\n## İmza Doğrulama\nGiden her istekte `HashValidator` bileşeni `merchant_key` ve `app_secret` kullanarak SHA-512 tabanlı `hash_key` üretir. Callback yanıtındaki imza tutmazsa işlem iptal edilir ve `ERR4012` kaydı düşülür.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 9 saniye, bağlantı havuzu tavanı 32, saatlik oran limiti 18.000 istek ve pod bellek sınırı 384 MB olarak sabitlenmiştir."
+    "content": "## Entegrasyon Özeti\nAlphaPosAdapter, iç ödeme modelini AlphaPOS REST sözleşmesine dönüştürür. Taksit sorgulama (`get_installments`), 2D/3D provizyon ve iade uç noktaları tek bir adaptör arkasında toplanır.\n\n## İmza Doğrulama\nGiden her istekte `HashValidator` bileşeni `merchant_key` ve `app_secret` kullanarak SHA-512 tabanlı `hash_key` üretir. Callback yanıtındaki imza tutmazsa işlem iptal edilir ve `ERR4012` kaydı düşülür.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 9 saniye, bağlantı havuzu tavanı 32, saatlik oran limiti 18.000 istek ve pod bellek sınırı 384 MB olarak sabitlenmiştir."
   },
   {
     "id": "webhook-relay",
@@ -233,7 +233,7 @@
     "entities": [
       "RefundEngine",
       "LedgerWriter",
-      "QnbPosAdapter",
+      "AlphaPosAdapter",
       "REFUND_EXCEEDS_CAPTURE_422"
     ],
     "relations": [
@@ -245,10 +245,10 @@
       [
         "RefundEngine",
         "calls",
-        "QnbPosAdapter"
+        "AlphaPosAdapter"
       ]
     ],
-    "content": "## İş Kuralları\nRefundEngine, üye işyerlerinden gelen tam ve kısmi iade taleplerini işler. İade tutarı onaylanmadan önce LedgerWriter üzerinden orijinal tahsilat ve daha önce yapılmış kısmi iadelerin toplamı doğrulanır.\n\n## Tutar Kontrolleri\nToplam iade miktarı orijinal tahsilatı aşarsa istek `REFUND_EXCEEDS_CAPTURE_422` hatasıyla reddedilir. Aynı gün içinde henüz takasa girmemiş işlemler için iade yerine iptal (void) akışı QnbPosAdapter üzerinden çağrılır.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 15 saniye, bağlantı havuzu tavanı 16, saatlik oran limiti 3.600 istek ve pod bellek sınırı 384 MB olarak sabitlenmiştir."
+    "content": "## İş Kuralları\nRefundEngine, üye işyerlerinden gelen tam ve kısmi iade taleplerini işler. İade tutarı onaylanmadan önce LedgerWriter üzerinden orijinal tahsilat ve daha önce yapılmış kısmi iadelerin toplamı doğrulanır.\n\n## Tutar Kontrolleri\nToplam iade miktarı orijinal tahsilatı aşarsa istek `REFUND_EXCEEDS_CAPTURE_422` hatasıyla reddedilir. Aynı gün içinde henüz takasa girmemiş işlemler için iade yerine iptal (void) akışı AlphaPosAdapter üzerinden çağrılır.\n\n## Operasyonel Limitler ve SLA\nBu servis için varsayılan okuma zaman aşımı 15 saniye, bağlantı havuzu tavanı 16, saatlik oran limiti 3.600 istek ve pod bellek sınırı 384 MB olarak sabitlenmiştir."
   },
   {
     "id": "iso8583-bridge",
@@ -752,7 +752,7 @@
     "language": "en",
     "entities": [
       "BulkheadProxy",
-      "QnbPosAdapter",
+      "AlphaPosAdapter",
       "WebhookRelay",
       "SYS7751"
     ],
@@ -760,7 +760,7 @@
       [
         "BulkheadProxy",
         "isolates",
-        "QnbPosAdapter"
+        "AlphaPosAdapter"
       ],
       [
         "BulkheadProxy",
@@ -768,7 +768,7 @@
         "WebhookRelay"
       ]
     ],
-    "content": "## Pool Partitioning\nBulkheadProxy assigns isolated worker thread pools and bounded semaphore queues per external partner so a slow merchant webhook server never starves card authorization threads bound for QnbPosAdapter.\n\n## Fast-Fail Shedding\nWhen a partner's isolated queue reaches 100% saturation for more than 2 seconds, incoming requests shed immediately with `SYS7751` instead of piling up memory in upstream callers.\n\n## Operational Limits and SLA\nThis service enforces a default read timeout of 6.5 seconds, connection pool cap of 88, hourly rate limit of 145,000 requests, and pod memory ceiling of 352 MB."
+    "content": "## Pool Partitioning\nBulkheadProxy assigns isolated worker thread pools and bounded semaphore queues per external partner so a slow merchant webhook server never starves card authorization threads bound for AlphaPosAdapter.\n\n## Fast-Fail Shedding\nWhen a partner's isolated queue reaches 100% saturation for more than 2 seconds, incoming requests shed immediately with `SYS7751` instead of piling up memory in upstream callers.\n\n## Operational Limits and SLA\nThis service enforces a default read timeout of 6.5 seconds, connection pool cap of 88, hourly rate limit of 145,000 requests, and pod memory ceiling of 352 MB."
   },
   {
     "id": "mcp-protocol-core",
